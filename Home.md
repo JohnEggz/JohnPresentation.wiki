@@ -8,7 +8,8 @@ Ideas:
 - Tables. Functionally similar to LaTeX array, or reportlab tables. Should support images and tex rendering inside cells
 - Auto images resizing and arranging
 - Background image
-- Font size and styles (CSS?) 
+- Font size and styles (CSS?)
+- API for custom python scripts
 
 Less important:
 - GUI preview / quick render
