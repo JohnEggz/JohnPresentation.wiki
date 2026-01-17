@@ -6,7 +6,7 @@ Ideas:
 
 - new slide syntax. For example `---`
 - LaTeX rendering support
-- Tables. Functionally similar to LaTeX array, or reportlab tables. Should support images and tex rendering
+- Tables. Functionally similar to LaTeX array, or reportlab tables. Should support images and tex rendering inside cells
 - Auto images resizing and arranging
 - Background image
 - Font size and styles (CSS?) 
