@@ -10,3 +10,5 @@ Ideas:
 - Auto images resizing and arranging
 - Background image
 - Font size and styles (CSS?) 
+- GUI preview / quick render
+- GUI style editor
